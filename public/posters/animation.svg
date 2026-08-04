@@ -1,0 +1,28 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0a1120"/>
+      <stop offset=".5" stop-color="#14263b"/>
+      <stop offset="1" stop-color="#090a0c"/>
+    </linearGradient>
+    <radialGradient id="cell" cx=".5" cy=".5" r=".5">
+      <stop stop-color="#d8ff3e" stop-opacity=".9"/>
+      <stop offset=".4" stop-color="#5db3ff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#5db3ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <g opacity=".72">
+    <circle cx="270" cy="280" r="160" fill="url(#cell)"/>
+    <circle cx="620" cy="400" r="220" fill="url(#cell)"/>
+    <circle cx="390" cy="650" r="190" fill="url(#cell)"/>
+    <circle cx="690" cy="720" r="110" fill="url(#cell)"/>
+  </g>
+  <g fill="none" stroke="#d8ff3e" opacity=".45">
+    <path d="M120 420c180-160 330 40 500-90s160-10 180 70" stroke-width="4"/>
+    <path d="M70 600c180 120 330-170 520-10s180 70 240 0" stroke-width="3"/>
+  </g>
+  <text x="70" y="910" fill="#d8ff3e" font-family="Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="7">ANIMATION</text>
+  <text x="70" y="995" fill="#fff" font-family="Arial, sans-serif" font-size="80" font-weight="900">AI VISUALS</text>
+  <text x="70" y="1065" fill="#aeb7c3" font-family="Arial, sans-serif" font-size="27">MEDICAL · PRODUCT · REALISTIC SCENES</text>
+</svg>

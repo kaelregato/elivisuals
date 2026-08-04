@@ -1,0 +1,26 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16191f"/>
+      <stop offset="1" stop-color="#090a0c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.18" r="0.7">
+      <stop stop-color="#d8ff3e" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#d8ff3e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <rect width="900" height="1200" fill="url(#glow)"/>
+  <g opacity=".18" stroke="#fff">
+    <path d="M0 160h900M0 320h900M0 480h900M0 640h900M0 800h900M0 960h900"/>
+    <path d="M150 0v1200M300 0v1200M450 0v1200M600 0v1200M750 0v1200"/>
+  </g>
+  <circle cx="650" cy="300" r="190" fill="#d8ff3e" opacity=".08"/>
+  <circle cx="650" cy="300" r="135" fill="none" stroke="#d8ff3e" stroke-width="3" opacity=".5"/>
+  <circle cx="650" cy="300" r="80" fill="#d8ff3e" opacity=".15"/>
+  <path d="M610 245l120 55-120 55z" fill="#d8ff3e"/>
+  <text x="70" y="760" fill="#d8ff3e" font-family="Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="8">VSL</text>
+  <text x="70" y="840" fill="#fff" font-family="Arial, sans-serif" font-size="82" font-weight="900">DIRECT</text>
+  <text x="70" y="925" fill="#fff" font-family="Arial, sans-serif" font-size="82" font-weight="900">RESPONSE</text>
+  <text x="70" y="1000" fill="#a7abb3" font-family="Arial, sans-serif" font-size="28">HOOK · STORY · PROOF · OFFER · CTA</text>
+</svg>

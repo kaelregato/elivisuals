@@ -1,0 +1,21 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f5f1e8"/>
+      <stop offset="1" stop-color="#cfd7df"/>
+    </linearGradient>
+    <linearGradient id="product" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#20242a"/>
+      <stop offset="1" stop-color="#08090b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <circle cx="720" cy="250" r="260" fill="#d8ff3e" opacity=".55"/>
+  <rect x="210" y="220" width="480" height="570" rx="70" fill="url(#product)" transform="rotate(-6 450 505)"/>
+  <rect x="280" y="320" width="340" height="230" rx="30" fill="#d8ff3e" opacity=".9" transform="rotate(-6 450 435)"/>
+  <text x="450" y="410" text-anchor="middle" fill="#101216" font-family="Arial, sans-serif" font-size="36" font-weight="900" transform="rotate(-6 450 435)">PRODUCT</text>
+  <text x="450" y="462" text-anchor="middle" fill="#101216" font-family="Arial, sans-serif" font-size="24" font-weight="700" transform="rotate(-6 450 435)">DEMO + BENEFITS</text>
+  <text x="70" y="910" fill="#15171b" font-family="Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="7">CLASSIC</text>
+  <text x="70" y="995" fill="#15171b" font-family="Arial, sans-serif" font-size="78" font-weight="900">E-COMMERCE</text>
+  <text x="70" y="1065" fill="#444a52" font-family="Arial, sans-serif" font-size="27">UGC · PRODUCT DEMO · SOCIAL AD</text>
+</svg>

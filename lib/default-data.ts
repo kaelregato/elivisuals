@@ -1,0 +1,76 @@
+import type { PortfolioProfile, PortfolioProject } from "@/lib/types";
+
+export const defaultProfile: PortfolioProfile = {
+  id: 1,
+  full_name: "Eli",
+  headline: "E-commerce Video Editor & AI Creative Specialist",
+  about:
+    "I create conversion-focused e-commerce videos, direct-response VSLs, classic social ads, and realistic AI-assisted animation. My workflow combines persuasive pacing, precise B-roll, natural-looking AI visuals, sound design, and platform-ready delivery.",
+  email: "your@email.com",
+  phone: "",
+  location: "Philippines · Available worldwide",
+  resume_url: null,
+  resume_public_id: null,
+  availability: "Available for freelance and long-term editing work",
+  calendly_url: "",
+  linkedin_url: "",
+  upwork_url: "",
+  github_url: "",
+};
+
+export const sampleProjects: PortfolioProject[] = [
+  {
+    id: "sample-vsl",
+    title: "Direct-Response Health VSL",
+    slug: "direct-response-health-vsl",
+    category: "VSL",
+    description:
+      "A sample slot for a conversion-focused VSL with hook development, voice-over pacing, product reveal, B-roll planning, captions, and CTA structure.",
+    client: "Replace with your project",
+    video_url: null,
+    video_public_id: null,
+    poster_url: "/posters/vsl.svg",
+    poster_public_id: null,
+    tools: ["VSL Editing", "B-roll", "Sound Design", "AI Visuals"],
+    featured: true,
+    orientation: "vertical",
+    sort_order: 1,
+    is_sample: true,
+  },
+  {
+    id: "sample-classic",
+    title: "Classic E-commerce Social Ad",
+    slug: "classic-ecommerce-social-ad",
+    category: "Classic",
+    description:
+      "A sample slot for product-led editing using clean cuts, testimonials, demonstrations, benefit overlays, music, and mobile-first pacing.",
+    client: "Replace with your project",
+    video_url: null,
+    video_public_id: null,
+    poster_url: "/posters/classic.svg",
+    poster_public_id: null,
+    tools: ["Product Ads", "UGC", "Motion Graphics", "Color"],
+    featured: true,
+    orientation: "vertical",
+    sort_order: 2,
+    is_sample: true,
+  },
+  {
+    id: "sample-animation",
+    title: "AI Medical Animation",
+    slug: "ai-medical-animation",
+    category: "Animation",
+    description:
+      "A sample slot for realistic AI-generated medical or product animation with detailed prompts, smooth transitions, and natural documentary-style visuals.",
+    client: "Replace with your project",
+    video_url: null,
+    video_public_id: null,
+    poster_url: "/posters/animation.svg",
+    poster_public_id: null,
+    tools: ["AI Animation", "VEO", "Prompt Design", "Compositing"],
+    featured: true,
+    orientation: "vertical",
+    sort_order: 3,
+    is_sample: true,
+  },
+];
